@@ -1,0 +1,11 @@
+<header>
+    <h1>Mini Projet MVC JEE</h1>
+
+    <nav>
+        <a href="dashboard.jsp">Accueil</a>
+        <a href="produits.jsp">Produits</a>
+        <a href="categories.jsp">Catégories</a>
+        <a href="mouvements.jsp">Mouvements</a>
+    </nav>
+</header>
+<hr>
